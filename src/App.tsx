@@ -685,22 +685,46 @@ export default function App() {
 
   const renderResults = () => {
     const digitalGifts = [
-      { id: "d1", name: "Mastering Italian Cuisine", price: 120, description: "A live, interactive digital masterclass with Michelin-starred chefs streamed to your home.", image: "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=80&w=400", bestSeller: true },
-      { id: "d2", name: "The Wellness Annual Pass", price: 85, description: "Unlimited access to meditation, yoga, and fitness apps for a full year of mindfulness.", image: "https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&q=80&w=400" },
-      { id: "d3", name: "Curated E-Gift Bundle", price: 50, description: "A personalized selection of digital vouchers for high-end sustainable boutiques.", image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80&w=400" },
+      { id: "d1", name: "Spotify Premium", price: 10, description: "Ad-free music streaming with offline downloads and unlimited skips.", image: "https://images.unsplash.com/photo-1614680376573-df3480f0c6ff?auto=format&fit=crop&q=80&w=400", bestSeller: true },
+      { id: "d2", name: "Netflix Gift Card", price: 25, description: "Unlock endless entertainment with movies, shows, and exclusive originals.", image: "https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&q=80&w=400" },
+      { id: "d3", name: "Amazon Prime", price: 14, description: "Fast shipping, streaming movies, music, and exclusive deals.", image: "https://images.unsplash.com/photo-1523474253046-8cd2748b5fd2?auto=format&fit=crop&q=80&w=400" },
+      { id: "d4", name: "Duolingo Plus", price: 12, description: "Learn languages with ad-free access and offline lessons.", image: "https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&q=80&w=400" },
+      { id: "d5", name: "Apple Music", price: 11, description: "90 million songs, exclusive releases, and spatial audio.", image: "https://images.unsplash.com/photo-1611339555312-e607c8352fd7?auto=format&fit=crop&q=80&w=400" },
+      { id: "d6", name: "Headspace", price: 70, description: "Annual meditation and mindfulness subscription.", image: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&q=80&w=400" },
+      { id: "d7", name: "Disney+", price: 8, description: "Stream Disney, Marvel, Pixar, Star Wars, and National Geographic.", image: "https://images.unsplash.com/photo-1616530940355-351fabd9524b?auto=format&fit=crop&q=80&w=400" },
+      { id: "d8", name: "YouTube Premium", price: 14, description: "Ad-free videos, offline downloads, and YouTube Music included.", image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&q=80&w=400" },
+      { id: "d9", name: "Hulu", price: 8, description: "Stream live TV, original series, and on-demand favorites.", image: "https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&q=80&w=400", bestSeller: true },
+      { id: "d10", name: "Audible", price: 15, description: "Audiobooks and original podcasts, one credit per month.", image: "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&q=80&w=400" },
+      { id: "d11", name: "Microsoft 365", price: 10, description: "Office apps, cloud storage, and premium features.", image: "https://images.unsplash.com/photo-1633419461186-7d40a38105ec?auto=format&fit=crop&q=80&w=400" },
+      { id: "d12", name: "Calm App", price: 70, description: "Sleep stories, meditation, and relaxation content.", image: "https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5?auto=format&fit=crop&q=80&w=400" },
     ];
 
     const physicalGifts = {
-      featured: { id: "p1", name: "The Serenity Spa Box", price: 145, description: "A hand-curated collection of organic salts, silk eye masks, and artisanal candles for the ultimate home sanctuary.", image: "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&q=80&w=400" },
+      featured: { id: "p1", name: "Gourmet Chocolate Box", price: 35, description: "Handcrafted artisan chocolates in assorted flavors, beautifully packaged.", image: "https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&q=80&w=400" },
       others: [
-        { id: "p2", name: "Personalized Heirloom Jewelry", price: 210, description: "14k gold with custom engraving.", image: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&q=80&w=400" },
-        { id: "p3", name: "Artisanal Ceramic Trio", price: 95, description: "Hand-thrown stoneware for the home.", image: "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&q=80&w=400" },
+        { id: "p2", name: "Scented Candle Set", price: 28, description: "Luxury soy candles with essential oils in decorative holders.", image: "https://images.unsplash.com/photo-1602607434860-b5b2f7e0a2c2?auto=format&fit=crop&q=80&w=400" },
+        { id: "p3", name: "Plush Teddy Bear", price: 22, description: "Ultra-soft cuddly bear, perfect for hugging and gifting.", image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&q=80&w=400" },
+        { id: "p4", name: "Gourmet Coffee Kit", price: 40, description: "Premium coffee beans with elegant brewing accessories.", image: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=400" },
+        { id: "p5", name: "Succulent Plant Set", price: 25, description: "Assorted low-maintenance succulents in geometric pots.", image: "https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&q=80&w=400" },
+        { id: "p6", name: "Artisan Soap Set", price: 18, description: "Handmade natural soaps with botanical fragrances.", image: "https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?auto=format&fit=crop&q=80&w=400" },
+        { id: "p7", name: "Wine Gift Box", price: 55, description: "Premium wine selection with elegant packaging.", image: "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&q=80&w=400" },
+        { id: "p8", name: "Silk Eye Mask", price: 20, description: "Luxurious silk sleep mask for restful sleep.", image: "https://images.unsplash.com/photo-1520209759809-a9bcb6cb3241?auto=format&fit=crop&q=80&w=400" },
+        { id: "p9", name: "Jigsaw Puzzle", price: 15, description: "Beautiful 1000-piece puzzle with stunning artwork.", image: "https://images.unsplash.com/photo-1494059980473-813e73ee784b?auto=format&fit=crop&q=80&w=400" },
+        { id: "p10", name: "Gourmet Tea Set", price: 30, description: "Premium loose leaf teas from around the world.", image: "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&q=80&w=400" },
+        { id: "p11", name: "Bluetooth Speaker", price: 45, description: "Portable waterproof speaker with premium sound.", image: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&q=80&w=400" },
+        { id: "p12", name: "Cozy Blanket", price: 35, description: "Ultra-soft fleece blanket, perfect for relaxation.", image: "https://images.unsplash.com/photo-1580301762395-21ce84d00bc6?auto=format&fit=crop&q=80&w=400" },
       ]
     };
 
     const experienceGifts = [
-      { id: "e1", name: "Vintage Vineyard Retreat", price: 350, description: "Private tasting and tour for two at an award-winning estate.", image: "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&q=80&w=400" },
-      { id: "e2", name: "Zen Day Sanctuary", price: 280, description: "Full day immersion including hydrotherapy and 90-minute massage.", image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&q=80&w=400" },
+      { id: "e1", name: "Movie Ticket Pair", price: 30, description: "Two tickets to any standard screening at participating theaters.", image: "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&q=80&w=400" },
+      { id: "e2", name: "Spa Day Voucher", price: 120, description: "Full access to spa facilities with a relaxing massage session.", image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&q=80&w=400" },
+      { id: "e3", name: "Escape Room", price: 60, description: "Adventure puzzle experience for two at top-rated venues.", image: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&q=80&w=400" },
+      { id: "e4", name: "Cooking Class", price: 85, description: "Interactive cooking lesson with a professional chef.", image: "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=80&w=400" },
+      { id: "e5", name: "Bowling Night", price: 40, description: "Two hours of bowling with shoe rental included.", image: "https://images.unsplash.com/photo-1535136316710-87115f8e8c93?auto=format&fit=crop&q=80&w=400" },
+      { id: "e6", name: "Wine Tasting", price: 75, description: "Guided wine tasting experience at local winery.", image: "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&q=80&w=400" },
+      { id: "e7", name: "Concert Tickets", price: 150, description: "Two tickets to see your favorite artist live.", image: "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&q=80&w=400" },
+      { id: "e8", name: "Kayaking Adventure", price: 90, description: "Guided kayaking tour through scenic waterways.", image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=400" },
     ];
 
     const handleSelectGift = (gift: any) => {
@@ -715,20 +739,20 @@ export default function App() {
         exit={{ opacity: 0 }}
         className="min-h-screen bg-white pb-16 md:pb-32"
       >
-        <div className="max-w-[1300px] mx-auto px-4 md:px-8 pt-8 md:pt-12">
+        <div className="max-w-[1300px] mx-auto px-4 md:px-8 pt-6 md:pt-12">
           {/* Hero Header */}
-          <div className="mb-8 md:mb-16 max-w-2xl">
-            <h1 className="text-2xl md:text-4xl font-bold text-stone-900 tracking-tight mb-4 md:mb-6 leading-tight">Your Curated Gift Results</h1>
-            <p className="text-sm md:text-base text-stone-500 leading-relaxed">
+          <div className="mb-6 md:mb-16 max-w-2xl text-center md:text-left">
+            <h1 className="text-xl md:text-4xl font-bold text-stone-900 tracking-tight mb-2 md:mb-6 leading-tight">Your Curated Gift Results</h1>
+            <p className="text-xs md:text-base text-stone-500 leading-relaxed">
               We've hand-selected these options based on your preferences.
             </p>
           </div>
 
           {/* Section 1: Digital Gifts */}
-          <section className="mb-12 md:mb-32">
-            <div className="flex flex-col sm:flex-row items-end justify-between gap-4 mb-6 md:mb-12">
-              <div className="space-y-1 md:space-y-2">
-                <span className="text-pink-600 font-semibold tracking-widest text-[10px] uppercase">Instant Joy</span>
+          <section className="mb-8 md:mb-32">
+            <div className="flex flex-col md:flex-row md:items-end md:justify-between mb-4 md:mb-12">
+              <div className="space-y-1 md:space-y-2 text-center md:text-left">
+                <span className="text-pink-600 font-semibold tracking-widest text-[10px] uppercase">Instant Delivery</span>
                 <h2 className="text-lg md:text-xl font-bold text-stone-900">Digital Gifts</h2>
               </div>
               <button className="text-pink-600 font-bold flex items-center gap-1 md:gap-2 hover:underline text-xs md:text-sm">
@@ -736,35 +760,35 @@ export default function App() {
               </button>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8">
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-8">
               {digitalGifts.map((gift) => (
                 <motion.div 
                   key={gift.id}
-                  whileHover={{ y: -8 }}
-                  className="bg-white rounded-xl md:rounded-[2rem] overflow-hidden group border border-stone-100 shadow-sm hover:shadow-xl transition-all duration-500"
+                  whileHover={{ y: -4 }}
+                  className="bg-white rounded-lg md:rounded-[2rem] overflow-hidden group border border-stone-100 shadow-sm hover:shadow-md transition-all duration-300"
                 >
-                  <div className="aspect-[4/3] overflow-hidden relative">
+                  <div className="aspect-square md:aspect-[4/3] overflow-hidden relative">
                     <img 
                       src={gift.image} 
                       alt={gift.name} 
-                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" 
+                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" 
                     />
                     {gift.bestSeller && (
-                      <div className="absolute top-3 md:top-6 right-3 md:right-6 bg-white/90 backdrop-blur-md px-2 md:px-4 py-1 md:py-1.5 rounded-full text-[8px] md:text-[10px] font-bold text-pink-600 tracking-widest uppercase shadow-sm">
+                      <div className="absolute top-2 md:top-6 right-2 md:right-6 bg-white/90 backdrop-blur-md px-1.5 md:px-4 py-0.5 md:py-1.5 rounded-full text-[6px] md:text-[10px] font-bold text-pink-600 tracking-widest uppercase shadow-sm">
                         Best Seller
                       </div>
                     )}
                   </div>
-                  <div className="p-4 md:p-8 space-y-4 md:space-y-6">
-                    <div className="flex justify-between items-start gap-4">
-                      <h3 className="text-base md:text-xl font-bold text-stone-900 leading-tight">{gift.name}</h3>
-                      <span className="font-bold text-base md:text-xl text-stone-900">${gift.price}</span>
+                  <div className="p-2 md:p-8 space-y-2 md:space-y-6">
+                    <div className="flex justify-between items-start gap-1 md:gap-4">
+                      <h3 className="text-[10px] md:text-xl font-bold text-stone-900 leading-tight">{gift.name}</h3>
+                      <span className="font-bold text-[10px] md:text-xl text-stone-900">${gift.price}</span>
                     </div>
-                    <p className="text-xs md:text-sm text-stone-500 line-clamp-2 leading-relaxed">{gift.description}</p>
+                    <p className="text-[9px] md:text-sm text-stone-500 line-clamp-1 md:line-clamp-2 leading-relaxed hidden md:block">{gift.description}</p>
                     <Button 
                       onClick={() => handleSelectGift(gift)}
                       variant="none"
-                      className="w-full py-2 md:py-4 rounded-full editorial-gradient text-white font-bold text-xs md:text-sm shadow-lg shadow-pink-200 hover:scale-[0.98] transition-all active:scale-95"
+                      className="w-full py-1.5 md:py-4 rounded-full editorial-gradient text-white font-bold text-[9px] md:text-sm shadow-md md:shadow-lg shadow-pink-200 hover:scale-[0.98] transition-all active:scale-95"
                     >
                       Customize
                     </Button>
@@ -775,33 +799,38 @@ export default function App() {
           </section>
 
           {/* Section 2: Physical Gifts */}
-          <section className="mb-12 md:mb-32 bg-stone-50/50 -mx-4 md:-mx-8 px-4 md:px-8 py-12 md:py-24 rounded-2xl md:rounded-[3rem]">
+          <section className="mb-8 md:mb-32 bg-stone-50/50 -mx-4 md:-mx-8 px-4 md:px-8 py-8 md:py-24 rounded-2xl md:rounded-[3rem]">
             <div className="max-w-[1300px] mx-auto">
-              <div className="mb-6 md:mb-12 space-y-1 md:space-y-2">
-                <span className="text-purple-600 font-semibold tracking-widest text-[10px] uppercase">Tactile Beauty</span>
-                <h2 className="text-lg md:text-xl font-bold text-stone-900">Physical Gifts</h2>
+              <div className="flex flex-col md:flex-row md:items-end md:justify-between mb-4 md:mb-12 space-y-1 md:space-y-2">
+                <div className="text-center md:text-left">
+                  <span className="text-purple-600 font-semibold tracking-widest text-[10px] uppercase">Ready to Gift</span>
+                  <h2 className="text-lg md:text-xl font-bold text-stone-900">Physical Gifts</h2>
+                </div>
+                <button className="text-purple-600 font-bold flex items-center justify-center gap-1 md:gap-2 hover:underline text-xs md:text-sm">
+                  View all <ArrowRight className="w-3 h-3 md:w-4 md:h-4" />
+                </button>
               </div>
 
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 md:gap-10">
+              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-12 gap-3 md:gap-10">
                 {/* Featured Card */}
-                <div className="lg:col-span-7 bg-white rounded-2xl md:rounded-[2.5rem] overflow-hidden group shadow-sm border border-stone-100">
+                <div className="col-span-2 md:col-span-2 lg:col-span-7 bg-white rounded-lg md:rounded-[2.5rem] overflow-hidden group shadow-sm border border-stone-100">
                   <div className="flex flex-col md:flex-row h-full">
-                    <div className="md:w-1/2 overflow-hidden h-[200px] md:h-auto">
+                    <div className="md:w-1/2 overflow-hidden h-[120px] md:h-auto">
                       <img 
                         src={physicalGifts.featured.image} 
                         alt={physicalGifts.featured.name} 
-                        className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" 
+                        className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" 
                       />
                     </div>
-                    <div className="md:w-1/2 p-4 md:p-12 flex flex-col justify-center space-y-4 md:space-y-8">
-                      <h3 className="text-xl md:text-3xl font-bold text-stone-900 leading-tight">{physicalGifts.featured.name}</h3>
-                      <p className="text-stone-500 text-sm md:text-lg leading-relaxed">{physicalGifts.featured.description}</p>
-                      <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 md:gap-6 pt-2 md:pt-4">
-                        <span className="text-2xl md:text-3xl font-bold text-stone-900">${physicalGifts.featured.price}</span>
+                    <div className="md:w-1/2 p-3 md:p-12 flex flex-col justify-center space-y-2 md:space-y-8">
+                      <h3 className="text-sm md:text-3xl font-bold text-stone-900 leading-tight">{physicalGifts.featured.name}</h3>
+                      <p className="text-[10px] md:text-lg text-stone-500 line-clamp-2 md:line-clamp-none leading-relaxed">{physicalGifts.featured.description}</p>
+                      <div className="flex flex-col sm:flex-row items-start sm:items-center gap-2 md:gap-6 pt-1 md:pt-4">
+                        <span className="text-lg md:text-3xl font-bold text-stone-900">${physicalGifts.featured.price}</span>
                         <Button 
                           onClick={() => handleSelectGift(physicalGifts.featured)}
                           variant="none"
-                          className="flex-1 py-2 md:py-4 rounded-full editorial-gradient text-white font-bold text-xs md:text-sm shadow-lg shadow-pink-200"
+                          className="flex-1 py-1.5 md:py-4 rounded-full editorial-gradient text-white font-bold text-[9px] md:text-sm shadow-md md:shadow-lg shadow-pink-200"
                         >
                           Customize
                         </Button>
@@ -811,26 +840,26 @@ export default function App() {
                 </div>
 
                 {/* Side Cards */}
-                <div className="lg:col-span-5 flex flex-col gap-4 md:gap-8">
+                <div className="col-span-2 md:col-span-1 lg:col-span-5 flex flex-col gap-3 md:gap-8">
                   {physicalGifts.others.map((gift) => (
-                    <div key={gift.id} className="bg-white rounded-xl md:rounded-[2rem] p-3 md:p-6 flex gap-3 md:gap-6 group border border-stone-100 shadow-sm hover:shadow-md transition-all">
-                      <div className="w-20 md:w-32 h-20 md:h-32 rounded-xl md:rounded-2xl overflow-hidden shrink-0 shadow-inner">
+                    <div key={gift.id} className="bg-white rounded-lg md:rounded-[2rem] p-2 md:p-6 flex gap-2 md:gap-6 group border border-stone-100 shadow-sm hover:shadow-md transition-all">
+                      <div className="w-14 md:w-32 h-14 md:h-32 rounded-lg md:rounded-2xl overflow-hidden shrink-0 shadow-inner">
                         <img 
                           src={gift.image} 
                           alt={gift.name} 
-                          className="w-full h-full object-cover group-hover:rotate-3 transition-transform duration-500" 
+                          className="w-full h-full object-cover group-hover:rotate-3 transition-transform duration-300" 
                         />
                       </div>
-                      <div className="flex flex-col justify-between py-1 flex-grow">
-                        <div className="space-y-1">
-                          <h4 className="font-bold text-sm md:text-lg text-stone-900">{gift.name}</h4>
-                          <p className="text-xs md:text-sm text-stone-500 line-clamp-1">{gift.description}</p>
+                      <div className="flex flex-col justify-between py-0.5 flex-grow">
+                        <div className="space-y-0.5">
+                          <h4 className="font-bold text-[10px] md:text-lg text-stone-900">{gift.name}</h4>
+                          <p className="text-[8px] md:text-sm text-stone-500 line-clamp-1">{gift.description}</p>
                         </div>
                         <div className="flex items-center justify-between">
-                          <span className="font-bold text-base md:text-xl text-stone-900">${gift.price}</span>
+                          <span className="font-bold text-[10px] md:text-xl text-stone-900">${gift.price}</span>
                           <button 
                             onClick={() => handleSelectGift(gift)}
-                            className="text-pink-600 font-bold text-xs md:text-sm border-b-2 border-pink-100 hover:border-pink-500 transition-all pb-0.5"
+                            className="text-pink-600 font-bold text-[8px] md:text-sm border-b border-pink-100 hover:border-pink-500 transition-all"
                           >
                             Customize
                           </button>
@@ -844,33 +873,38 @@ export default function App() {
           </section>
 
           {/* Section 3: Experience Gifts */}
-          <section className="mb-12 md:mb-32">
-            <div className="mb-6 md:mb-12 space-y-1 md:space-y-2">
-              <span className="text-blue-600 font-semibold tracking-widest text-[10px] uppercase">Unforgettable Moments</span>
-              <h2 className="text-lg md:text-xl font-bold text-stone-900">Experience Gifts</h2>
+          <section className="mb-8 md:mb-32">
+            <div className="flex flex-col md:flex-row md:items-end md:justify-between mb-4 md:mb-12 space-y-1 md:space-y-2">
+              <div className="text-center md:text-left">
+                <span className="text-blue-600 font-semibold tracking-widest text-[10px] uppercase">Create Memories</span>
+                <h2 className="text-lg md:text-xl font-bold text-stone-900">Experience Gifts</h2>
+              </div>
+              <button className="text-blue-600 font-bold flex items-center justify-center gap-1 md:gap-2 hover:underline text-xs md:text-sm">
+                View all <ArrowRight className="w-3 h-3 md:w-4 md:h-4" />
+              </button>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-12">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-12">
               {experienceGifts.map((gift) => (
-                <div key={gift.id} className="relative rounded-2xl md:rounded-[2.5rem] overflow-hidden group h-[350px] md:h-[550px] shadow-2xl">
+                <div key={gift.id} className="relative rounded-xl md:rounded-[2.5rem] overflow-hidden group h-[200px] md:h-[550px] shadow-xl">
                   <img 
                     src={gift.image} 
                     alt={gift.name} 
-                    className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-[2s]" 
+                    className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" 
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-stone-900/90 via-stone-900/20 to-transparent" />
-                  <div className="absolute bottom-0 left-0 p-4 md:p-12 w-full flex flex-col gap-3 md:gap-6 text-white">
-                    <div className="flex flex-col sm:flex-row justify-between items-end gap-3 md:gap-8">
-                      <div className="max-w-xs space-y-2 md:space-y-3">
-                        <h3 className="text-xl md:text-4xl font-bold leading-tight">{gift.name}</h3>
-                        <p className="text-white/70 text-xs md:text-sm leading-relaxed">{gift.description}</p>
+                  <div className="absolute bottom-0 left-0 p-3 md:p-12 w-full flex flex-col gap-2 md:gap-6 text-white">
+                    <div className="flex flex-col sm:flex-row justify-between items-end gap-2 md:gap-8">
+                      <div className="max-w-xs space-y-1 md:space-y-3">
+                        <h3 className="text-sm md:text-4xl font-bold leading-tight">{gift.name}</h3>
+                        <p className="text-white/70 text-[9px] md:text-sm leading-relaxed line-clamp-1 md:line-clamp-none">{gift.description}</p>
                       </div>
-                      <div className="text-right space-y-2 md:space-y-6">
-                        <p className="text-2xl md:text-4xl font-bold tracking-tighter">${gift.price}</p>
+                      <div className="text-right space-y-1 md:space-y-6">
+                        <p className="text-lg md:text-4xl font-bold tracking-tighter">${gift.price}</p>
                         <Button 
                           onClick={() => handleSelectGift(gift)}
                           variant="none"
-                          className="px-6 md:px-10 py-2 md:py-4 rounded-full bg-white text-pink-600 font-bold text-xs md:text-sm hover:bg-pink-50 transition-colors shadow-xl"
+                          className="px-4 md:px-10 py-1.5 md:py-4 rounded-full bg-white text-pink-600 font-bold text-[9px] md:text-sm hover:bg-pink-50 transition-colors shadow-lg md:shadow-xl"
                         >
                           Customize
                         </Button>
