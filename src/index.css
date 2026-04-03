@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-stone-50 text-stone-900 font-sans antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl;
+}
+
+.step-transition-enter {
+  opacity: 0;
+  transform: translateX(20px);
+}
+.step-transition-enter-active {
+  opacity: 1;
+  transform: translateX(0);
+  transition: all 300ms ease-out;
+}
+.step-transition-exit {
+  opacity: 1;
+  transform: translateX(0);
+}
+.step-transition-exit-active {
+  opacity: 0;
+  transform: translateX(-20px);
+  transition: all 300ms ease-in;
+}
+
+@layer utilities {
+  .bg-blob-pink {
+    background: radial-gradient(circle at 50% 50%, rgba(255, 107, 154, 0.15) 0%, rgba(255, 255, 255, 0) 70%);
+  }
+  .bg-blob-blue {
+    background: radial-gradient(circle at 50% 50%, rgba(91, 160, 245, 0.1) 0%, rgba(255, 255, 255, 0) 70%);
+  }
+  .editorial-gradient {
+    background: linear-gradient(135deg, #ac2a5b 0%, #ff6b9a 100%);
+  }
+
+  .canvas-bg {
+    background-image: radial-gradient(#ddbfc5 0.5px, transparent 0.5px);
+    background-size: 20px 20px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #e7e8e9;
+    border-radius: 10px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #d9dadb;
+  }
+}
+
+/* Custom range slider styling */
+input[type=range].premium-slider {
+  -webkit-appearance: none;
+  width: 100%;
+  background: transparent;
+}
+input[type=range].premium-slider:focus {
+  outline: none;
+}
+input[type=range].premium-slider::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 12px;
+  cursor: pointer;
+  background: #e8ddff;
+  border-radius: 9999px;
+}
+input[type=range].premium-slider::-webkit-slider-thumb {
+  height: 28px;
+  width: 28px;
+  border-radius: 9999px;
+  background: #ac2a5b;
+  cursor: pointer;
+  -webkit-appearance: none;
+  margin-top: -8px;
+  box-shadow: 0 4px 10px rgba(172, 42, 91, 0.3);
+  border: 3px solid #ffffff;
+}
+input[type=range].premium-slider::-moz-range-track {
+  width: 100%;
+  height: 12px;
+  cursor: pointer;
+  background: #e8ddff;
+  border-radius: 9999px;
+}
+input[type=range].premium-slider::-moz-range-thumb {
+  height: 28px;
+  width: 28px;
+  border-radius: 9999px;
+  background: #ac2a5b;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(172, 42, 91, 0.3);
+  border: 3px solid #ffffff;
+}
+
