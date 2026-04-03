@@ -229,7 +229,7 @@ export default function App() {
               { label: 'Anniversary', img: 'https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&q=80&w=200' },
               { label: 'New Home', img: 'https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&q=80&w=200' },
               { label: 'Baby Shower', img: 'https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&q=80&w=200' },
-              { label: 'Graduation', img: 'https://images.unsplash.com/photo-1523050853063-bd388f9c7d13?auto=format&fit=crop&q=80&w=200' },
+              { label: 'Graduation', img: 'https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&q=80&w=200' },
             ].map((occ) => (
               <div key={occ.label} className="flex-shrink-0 flex flex-col items-center group cursor-pointer">
                 <div className="w-16 md:w-full aspect-square rounded-full overflow-hidden mb-2 md:mb-6 ring-offset-2 md:ring-offset-4 ring-transparent group-hover:ring-pink-500 transition-all duration-500">
